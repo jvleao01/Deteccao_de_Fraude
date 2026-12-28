@@ -1,0 +1,7 @@
+# O dataset é lido pelo link e passa do limite de 100 MB do GitHub
+*.csv
+
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+venv/
